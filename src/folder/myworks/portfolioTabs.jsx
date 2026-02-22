@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import PortfolioGrid from "./PortfolioGrid";
+import PortfolioGrid from "../myworks/portfolioGrid"
 
 const PortfolioTabs = ({ tabs }) => {
   const [activeTab, setActiveTab] = useState(tabs[0].id);
